@@ -3,9 +3,9 @@
 3. [数据访问](https://github.com/lengluo/VCSoftware/wiki/数据访问)
 4. [缓存](https://github.com/lengluo/VCSoftware/wiki/缓存)
 
-**开始使用**
+## **一、开始使用**
 
-  新建.net core 2.0站点，Startup继承VCStartup，重载ConfigureServices和Configure方法
+ ##1、 新建.net core 2.0站点，Startup继承VCStartup，重载ConfigureServices和Configure方法
 ```
 public class Startup : VCStartup
     {
@@ -29,7 +29,7 @@ public class Startup : VCStartup
         }
     }
 ```
-配置log4net
+ ##2、配置log4net
 
 配置文件（默认appsettings.json)中log节点
 
