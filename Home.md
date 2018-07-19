@@ -29,3 +29,10 @@ public class Startup : VCStartup
         }
     }
 ```
+配置log4net
+
+配置文件（默认appsettings.json)中log节点
+
+`"log4net": "log4net.config"`
+
+添加log4net.config文件
